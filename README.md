@@ -1,14 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shabnam%20Begum&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20Finance%20Dashboards&descAlignY=55&descSize=16"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=200&section=header&text=Shabnam%20Begum&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20SQL%20%7C%20Excel%20%7C%20Tableau%20%7C%20Tally%20Prime&descAlignY=58&descSize=15"/>
 
 </div>
 
+---
+
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-shabnam--analyst.com-00e5ff?style=for-the-badge&logoColor=white)](https://shabnam-analyst.com)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-shabnam--analyst.com-1a6b6b?style=for-the-badge)](https://shabnam-analyst.com)
+&nbsp;
+[![Power BI Project](https://img.shields.io/badge/📊_Live_Dashboard-powerbiskills.shabnam--analyst.com-c9a84c?style=for-the-badge)](https://powerbiskills.shabnam-analyst.com)
+&nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-shabnam202003begum-181717?style=for-the-badge&logo=github)](https://github.com/shabnam202003begum)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com)
 
 </div>
 
@@ -16,48 +20,65 @@
 
 ## 👩‍💼 About Me
 
-```python
-shabnam = {
-    "name"       : "Shabnam Begum",
-    "role"       : "Data Analyst",
-    "website"    : "shabnam-analyst.com",
-    "focus"      : ["Finance Analytics", "Business Intelligence", "Data Visualization"],
-    "tools"      : ["Power BI", "Excel", "SQL", "Python", "GitHub"],
-    "currently"  : "Building interactive finance dashboards 📊",
-    "goal"       : "Turning raw data into business decisions 🚀"
-}
-```
+> *"I don't just read data — I tell its story."*
+
+I'm **Shabnam Begum**, a Data Analyst based in **Bengaluru, India** 🇮🇳
+
+I specialise in transforming raw business data into clean, interactive dashboards and reports that help organisations make smarter decisions. My expertise covers the full analytics workflow — from data entry in **Tally Prime**, querying with **SQL**, building models in **Excel**, all the way to publishing polished dashboards in **Power BI** and **Tableau**.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ My Toolkit
 
 <div align="center">
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+| Tool | Expertise | What I Do With It |
+|------|-----------|-------------------|
+| 📊 **Power BI** | ⭐⭐⭐⭐⭐ Advanced | KPI Cards, DAX Measures, Relationships, Slicers, Published Reports |
+| 🗄️ **SQL** | ⭐⭐⭐⭐⭐ Advanced | SELECT, JOINs, GROUP BY, Subqueries, Window Functions |
+| 📗 **Microsoft Excel** | ⭐⭐⭐⭐⭐ Advanced | Pivot Tables, VLOOKUP, XLOOKUP, Charts, Data Cleaning |
+| 🔵 **Tableau** | ⭐⭐⭐⭐ Intermediate | Dashboards, Story Points, Calculated Fields, Filters |
+| 🧾 **Tally Prime** | ⭐⭐⭐⭐ Intermediate | Ledgers, GST Reports, Balance Sheets, Financial Statements |
 
 </div>
 
 ---
 
-## 📊 Featured Projects
+## 📌 Featured Projects
 
-<div align="center">
+### 💰 Finance Dashboard — FY 2013–2014
+> **Tool:** Power BI &nbsp;|&nbsp; **Live:** [powerbiskills.shabnam-analyst.com](https://powerbiskills.shabnam-analyst.com)
 
-| Project | Description | Live Demo |
-|---|---|---|
-| 💰 **Finance Dashboard** | Interactive FY2013–14 finance analytics — KPI cards, slicers, charts | [🔗 Live](https://shabnam-analyst.com) |
-| 🛒 **Superstore Analytics** | Sales, profit & regional analysis using Superstore dataset | Coming Soon |
-| 📈 **Power BI Reports** | Collection of Power BI dashboards across finance & retail | Coming Soon |
+An end-to-end interactive finance dashboard built from a 700-row dataset spanning 5 countries, 5 business segments and 6 products.
 
-</div>
+**What's inside:**
+- ✅ KPI Cards — Total Revenue, Net Profit, COGS, Units Sold
+- ✅ Interactive Slicers — filter by Year, Segment, Country
+- ✅ Profit Trend Line Chart (monthly — FY 2013–2014)
+- ✅ Revenue by Segment (Donut), Profit by Country (Bar)
+- ✅ Product Performance Table with margin analysis
+- ✅ 5-page navigation (Overview · Sales · Profit · Products · Countries)
+
+---
+
+### 🛒 Superstore Sales Analysis
+> **Tool:** Power BI + Excel
+
+Analysis of the Superstore dataset — identifying top-performing products, loss-making sub-categories, and regional profitability trends.
+
+---
+
+### 🗄️ SQL Business Insights
+> **Tool:** SQL (MySQL)
+
+Complex queries using JOINs, GROUP BY, subqueries and aggregations to extract business insights from relational databases.
+
+---
+
+### 🧾 Tally Prime Financial Reports
+> **Tool:** Tally Prime
+
+Financial ledger management, GST return filing, and balance sheet generation for small business accounting.
 
 ---
 
@@ -65,14 +86,15 @@ shabnam = {
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=shabnam202003begum&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shabnam202003begum&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=shabnam202003begum&show_icons=true&theme=dark&hide_border=true&title_color=c9a84c&icon_color=1a6b6b&text_color=faf9f6&bg_color=0e0e12"/>
+&nbsp;
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shabnam202003begum&layout=compact&theme=dark&hide_border=true&title_color=c9a84c&text_color=faf9f6&bg_color=0e0e12"/>
 
 </div>
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=shabnam202003begum&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=shabnam202003begum&theme=dark&hide_border=true&ring=c9a84c&fire=1a6b6b&currStreakLabel=c9a84c&background=0e0e12)
 
 </div>
 
@@ -82,18 +104,18 @@ shabnam = {
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=shabnam202003begum&theme=tokyonight&no-frame=true&row=1&column=6)
+![Trophies](https://github-profile-trophy.vercel.app/?username=shabnam202003begum&theme=darkhub&no-frame=true&row=1&column=6&margin-w=8)
 
 </div>
 
 ---
 
-## 📌 What I'm Working On
+## 🎯 Currently
 
-- 🔭 Building a **Finance Dashboard** web app with interactive slicers and charts
-- 🌱 Learning advanced **DAX** formulas and **Power BI Service** publishing
-- 💡 Exploring **Python for data analysis** with pandas & matplotlib
-- 🎯 Goal: Publishing **5 analytics projects** on my portfolio site
+- 🔭 Publishing my **Finance Dashboard** at [powerbiskills.shabnam-analyst.com](https://powerbiskills.shabnam-analyst.com)
+- 📚 Learning advanced **DAX** and **Power BI Service** (Row-Level Security, Workspaces)
+- 🗺️ Building more **Tableau** dashboards and **SQL** case studies
+- 💼 Open to **Data Analyst** roles and freelance dashboard projects
 
 ---
 
@@ -101,9 +123,13 @@ shabnam = {
 
 <div align="center">
 
-💼 Open to **Data Analyst** roles and freelance **dashboard projects**
+**Portfolio →** [shabnam-analyst.com](https://shabnam-analyst.com)
+&nbsp;&nbsp;|&nbsp;&nbsp;
+**Live Dashboard →** [powerbiskills.shabnam-analyst.com](https://powerbiskills.shabnam-analyst.com)
+&nbsp;&nbsp;|&nbsp;&nbsp;
+**Location →** Bengaluru, India 🇮🇳
 
-📧 Reach me via my portfolio → **[shabnam-analyst.com](https://shabnam-analyst.com)**
+*"Turning raw data into business decisions — one dashboard at a time."*
 
 </div>
 
@@ -111,6 +137,6 @@ shabnam = {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=100&section=footer"/>
 
 </div>
